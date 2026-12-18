@@ -98,5 +98,5 @@ npm run build
 
 ## Credits
 
-- **Designed & Developed by:** **ABikram Mondal** — [bikrammondal.com](https://bikrammondal.com) · GitHub: [@vairagipanda](https://github.com/vairagipanda)
+- **Designed & Developed by:** **ABikram Mondal** — [abikrammondal.com](https://abikrammondal.com) · GitHub: [@vairagipanda](https://github.com/vairagipanda)
 - **Powered by:** **Turtbit** — [turtbit.com](https://turtbit.com)
